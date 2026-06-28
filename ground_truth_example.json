@@ -1,0 +1,12 @@
+[
+  {
+    "no": 1,
+    "soal": "Dalam NLP, mengapa preprocessing teks diperlukan sebelum proses embedding?",
+    "kunci": "Mengurangi noise"
+  },
+  {
+    "no": 2,
+    "soal": "Apa fungsi utama FAISS dalam pipeline RAG?",
+    "kunci": "Mencari chunk relevan"
+  }
+]

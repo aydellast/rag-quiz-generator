@@ -1,0 +1,17 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.python-version
+.cache/
+.huggingface/
+temp_*.pdf
+*.pdf
+!README.md
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
